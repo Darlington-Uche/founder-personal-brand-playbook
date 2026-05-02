@@ -1,6 +1,7 @@
 ---
 name: founder-personal-brand-playbook
 display_name: Founder Personal Brand Playbook
+description: Helps Solana founders build a distinctive personal brand on X with their own voice, writing style, and point of view — powered by patterns from the biggest founders in the ecosystem.
 category: Colosseum Hackathon
 version: 1.0.0
 author: Uc.sol
